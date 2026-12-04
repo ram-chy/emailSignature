@@ -1,8 +1,8 @@
 # Email Signature — Ram Chowdhury
 
-A clean, image-based HTML email signature that works in Gmail (and most other
-email clients). The signature is pure HTML tables with hosted PNG images — no
-external CSS or JavaScript — so Gmail keeps the layout when you paste it.
+A clean HTML email signature that works in Gmail (and most other email
+clients). The signature is pure HTML tables with hosted PNG images — no external
+CSS or JavaScript — so Gmail keeps the layout when you paste it.
 
 ## Preview
 
@@ -18,7 +18,7 @@ Open [`email-signature.html`](email-signature.html) in Chrome to preview it.
 | `assets/icon-gmail.png` | Gmail icon (192 × 192) |
 | `assets/icon-linkedin.png` | LinkedIn icon (192 × 192) |
 | `assets/icon-facebook.png` | Facebook icon (192 × 192) |
-| `assets/_src/` | SVG sources for the icons and profile ring |
+| `assets/_src/` | SVG sources for the icons |
 | `build-assets.py` | Rebuilds all PNG assets from the SVGs/photo |
 
 The images in `email-signature.html` are loaded from this repository's public
