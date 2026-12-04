@@ -1,0 +1,11 @@
+# Personal source photo — not needed in the public repo
+Screenshot_1.jpg
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
