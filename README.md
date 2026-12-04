@@ -6,7 +6,9 @@ CSS or JavaScript — so Gmail keeps the layout when you paste it.
 
 ## Preview
 
-Open [`email-signature.html`](email-signature.html) in Chrome to preview it.
+**Live page:** https://ram-chy.github.io/emailSignature/
+
+Or open [`email-signature.html`](email-signature.html) locally in Chrome.
 
 ## Files
 
@@ -33,7 +35,7 @@ update the `src` URLs in the HTML.
 
 ## Add it to Gmail
 
-1. Open `email-signature.html` in **Chrome** (the preview page).
+1. Open the live page — https://ram-chy.github.io/emailSignature/ — in **Chrome**.
 2. Select only the signature card — from **“Best Regards”** down to the icons.
    Do not include the white padding around it.
 3. Copy it (`Ctrl+C`).
